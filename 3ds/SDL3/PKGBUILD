@@ -1,5 +1,5 @@
 pkgname=3ds-SDL3
-pkgver=3.4.20
+pkgver=3.4.22
 pkgrel=1
 pkgdesc="Simple DirectMedia Layer version 3 (Nintendo 3DS port)"
 arch=('any')
@@ -13,7 +13,7 @@ makedepends=(
 )
 options=(!strip libtool staticlibs)
 source=("https://github.com/libsdl-org/SDL/releases/download/release-$pkgver/SDL3-$pkgver.tar.gz")
-sha256sums=('f3bb06f55bed9557227a700af2ea62e49497ebdf58037732a731a5fb3ef8581f')
+sha256sums=('60311d7eb782ba4db8dcf29c01c25e04071973a464a31dd96016dcdbe3ec9427')
 
 build() {
     source /opt/devkitpro/3dsvars.sh
